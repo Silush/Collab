@@ -1,6 +1,6 @@
 ﻿# Gandalf (chefe-de-gabinete e voz do Telegram)
 
-Status: nível aprovado pelo Sam em 12/11/2026 (N2 para mensagens fixas). Rotinas ainda não cadastradas.
+Status: nível aprovado pelo Sam em 12/11/2026 (N2 para mensagens fixas). Resumo do dia rodando desde 12/11 (tarefa local, Telegram ok). Gerenciador de tarefas sem registro desde 23/11.
 Substitui a Torre e o Fox. Uma voz só.
 
 ## Função

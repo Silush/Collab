@@ -39,24 +39,31 @@ Regra: ligar 2 ou 3 rotinas por vez. Rotina com 2 falhas seguidas pausa e vira i
 - Redes sociais sendo alimentadas
 - Collab e Samora crescendo
 
-## Andamento em 12/11/2026
+## Andamento em 10/12/2026 (revisão)
 
 | Item | Situação |
 |---|---|
-| Bot do Telegram (Gandalf) | Token novo, teste manual e script no Mac funcionando |
-| Log no Notion | Recebendo linhas das rotinas |
-| Gandalf (N2 em mensagens fixas) | Aprovado. Rotinas rodaram: leem e montam certo |
-| Envio automático ao Telegram | Domínio liberado e testado pelo Sam em 12/11. Falta uma execução de rotina registrada no log para confirmar. Plano B guardado em `docs/telegram-caixa-de-saida.md` |
-| Faramir (auditor) | Rascunho em `agentes/faramir.md` |
-| Trello "Produção de Conteúdo Collab" | Lido pelo Chrome do Mac (o conector não enxerga, o Sam é convidado) |
+| Telegram (Gandalf) | Funcionando. Resumo do dia enviado ao grupo todos os dias úteis, último em 10/12 às 8h |
+| Gandalf, resumo do dia | Rodando (tarefa local), com registro no log |
+| Gandalf, gerenciador de tarefas | Sem registro no log desde 23/11. Confirmar se foi desligado de propósito |
+| Log no Notion | Recebendo linhas (Gandalf, Clara e sessões) |
+| Central Collab Agêntica | Painel vivo. Atualizado pelo Supervisor em 09/12 às 18h25, estado geral "atenção" |
+| Supervisor de saúde | Rodando de segunda a sexta às 18h23. Próxima rodada: hoje, 18h23 |
+| Faramir (auditor) | Rascunho em `agentes/faramir.md`. A "Auditoria" que a Central mede não tem registro em 08/12 |
+
+## Fora do plano original que já existe
+
+Central de comando (painel), cockpits com botão do Gandalf, rotinas de tráfego, radar internacional, SPY de anúncios, SDR Instagram e Clara no Ubuntu. O plano anterior não previa o painel nem o Ubuntu como computador oficial.
 
 ## Pendências abertas
 
 | Item | Quem |
 |---|---|
-| Reativar o Gerenciador de tarefas (pausado pela regra das 2 falhas) e reenviar Resumo e Tarefas | Sam |
-| Encerrar o incidente do envio no log | Gandalf, na próxima execução |
-| Cadastrar as 2 rotinas agendadas (Resumo e Gerenciador) no app Claude Desktop, pasta `~/Collab`, modelo Haiku | Sam |
+| Confirmar se o Gerenciador de tarefas continua ligado (sem registro desde 23/11) | Sam |
+| Reconectar o Chrome do Ubuntu (SDR Instagram parou por isso em 09/12) | Sam |
+| Conferir por que a Auditoria não tem registro em 08/12 | Sam |
+| Conciliar posts do cockpit Collab com data vencida ainda como Agendado | Sam libera, rotina de auditoria executa |
+| Recarga automática de saldo de anúncios do @samoraleal com falha (dado de 05/12) | Sam |
 | Página "Mude CWSS" (Notion) com login e senha em texto aberto | Sam informou em 12/11 que não é mais usada. Sugestão: arquivar a página (nunca apagar) |
 | Contratos: incluir uso de IA, além da LGPD | Sam revisa, combinado para depois |
 | Etapas de produção do @samoraleal: usar as do cockpit (Ajustar, Revisar, Aprovado, Produção, Agendado, Publicado, Descartado). SDR Instagram, Threads e LinkedIn entram como canais | Ajustar pelo caminho |
