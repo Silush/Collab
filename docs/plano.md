@@ -39,7 +39,22 @@ Regra: ligar 2 ou 3 rotinas por vez. Rotina com 2 falhas seguidas pausa e vira i
 - Redes sociais sendo alimentadas
 - Collab e Samora crescendo
 
-## Andamento em 10/12/2026 (revisão)
+## Andamento em 29/12/2026 (revisão)
+
+| Item | Situação |
+|---|---|
+| Central Collab Agêntica | Viva. Atualizada pelo Supervisor em 28/12 às 18h25. Estado geral "atenção" |
+| Supervisor de saúde | Rodando seg a sex às 18h23, último em 28/12 |
+| Gandalf, resumo do dia | Rodando e enviando ao Telegram (24, 28 e 29/12 confirmados). O log agora tem uma página por execução |
+| Gandalf, leitura do Trello | Não confiável: em 29/12 a busca veio vazia e os quadros não foram lidos. O gerenciador de tarefas segue sem registro |
+| Auditoria diária | Sem medição de 22 a 27/12 (última em 21/12). Principal pendência da Central |
+| SDR Instagram | Fechou 28/12 com 0 envios e motivo ainda citando o Chrome. Conferir |
+| Saldo de anúncios do @samoraleal | Recarga automática com falha (dado de 05/12, não remedido) |
+| Laís (WhatsApp API) | Sem conversa nas últimas 24 h e sem orientação pelo cockpit |
+| Blocos CRM e tráfego da Central | CRM parado em 03/12. Tráfego atualizado em 23/12 |
+| Medição de consumo | Ajustes e Collab Tech com os mesmos tokens desde 23/12. Medição suspeita |
+
+## Andamento em 10/12/2026 (histórico)
 
 | Item | Situação |
 |---|---|
