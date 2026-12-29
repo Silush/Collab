@@ -27,6 +27,23 @@ Base: leitura da Central em 29/12/2026 (atualizada em 28/12 às 18h25, estado "a
 | 9 | Laís (WhatsApp API) sem conversa em 24 h e sem orientação pelo cockpit | Central | Confirmar se é pausa do fim de ano ou falha | Sam | Não |
 | 10 | Agendador e Laís com dado de 05/12 | Central | Entram na regra do item 7 | Claude | Junto com o 7 |
 
+## Diagnóstico dos itens 1, 2 e 8 (29/12/2026, só leitura)
+
+**Causa comum aos itens 1, 2 e 3: o Chrome do Ubuntu fica indisponível para as rotinas.**
+
+| Item | O que se encontrou |
+|---|---|
+| 1. Auditoria | A tarefa está ligada e dispara todo dia às 19h40 (última em 28/12). Mas o batimento dela mostra **erro, 5 falhas seguidas**, com 5 posts pendentes: "ferramentas claude-in-chrome não apareceram após 3 tentativas". O prompt foi reescrito em 29/12 com a regra de nunca terminar em silêncio e com o batimento. O texto novo registra que a Auditoria ficou de 15/11 a 23/12 sem confirmar post algum, o que explica os posts vencidos ainda como "Agendado" (item 5) |
+| 2. SDR Instagram | A tarefa "(Ubuntu)" está **desligada desde 23/12**. O pedido no cockpit foi fechado em 29/12 às 15h38 por "Muse" como "concluído", com **0 enviados**: Chrome do Ubuntu indisponível, caixa não lida. Ou seja, a caixa do Direct não é lida há dias, e o status "concluído" esconde isso |
+| 8. CRM e tráfego | Os blocos da Central são montados pelo script do Supervisor (`sistema/supervisor`, versão de 03/12). O prompt atual do Supervisor (de 07/12) o proíbe de tocar em CRM, social, tráfego e ranking. **O bloco de CRM ficou sem escritor desde então**, por isso parou em 03/12. O de tráfego foi atualizado em 23/12 por outra rotina |
+
+**Efeito colateral importante:** a Central mostra "Ubuntu ok" porque a Clara conseguiu usar o Chrome às 16h20 de 28/12. Isso mascara que a Auditoria e o SDR Instagram falharam no mesmo dia (17h39 e 19h44). Reforça o item 7.
+
+**Perguntas para o Sam:**
+1. O SDR Instagram foi mesmo movido para a Muse e a tarefa do Ubuntu desligada de propósito em 23/12?
+2. O Chrome do Ubuntu está aberto, com a extensão Claude ativa e logada, e o computador ligado?
+3. O bloco de CRM da Central deve voltar a ser montado? Se sim, qual rotina é a dona?
+
 ## Ordem sugerida
 1. Itens 1 e 2 (diagnóstico, sem risco).
 2. Itens 3 e 4 (dependem de você).
